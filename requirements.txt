@@ -1,0 +1,13 @@
+# Core
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+
+# Web UI
+streamlit
+
+# Optional, for XGBoost model
+xgboost
+
